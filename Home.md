@@ -6,7 +6,7 @@ We will be using the wiki for a number of things such as tutorials, changelogs, 
 * [v1.0.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.0.0)
 
 ## 📝 Changelog
-* [List of changes]() 
+* [List of changes](https://github.com/northwesttrees-gaming/PortalGates/wiki/Changelog) 
 
 ## 🎬 Tutorials
 * [PORTAL GATES: How to use my mod, Portal Gates](https://youtu.be/xzDNQ3mlURQ)
