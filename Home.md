@@ -2,7 +2,7 @@
 We will be using the wiki for a number of things such as tutorials, changelogs, and links to releases.
 
 ## 📁 Releases & Changelog
-#### Minecraft 1.18.2
+Minecraft 1.18.2
 * [v1.0.1](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.0.1)
 * [v1.0.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.0.0)
 
