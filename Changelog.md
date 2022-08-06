@@ -1,5 +1,6 @@
 ## Minecraft Forge 1.18.2
 ### 1.0.1 - Patch
+* Changed the default delay time for portal gates to 100 ticks (5 seconds).
 * Changed Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals to be breakable.
 * Changed Portal Gate Steps, Portal Gate Slabs, Portal Gate Slab Crystals now have a hardness of 5.
 * Changed Portal Gate Steps, Portal Gate Slabs, Portal Gate Slab Crystals now have pickaxes as the tool to mine.
