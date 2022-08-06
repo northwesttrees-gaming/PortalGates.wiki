@@ -1,9 +1,9 @@
 ## Release 1.0.0 - Minecraft Forge 1.18.2
 ### 1.0.1 - Patch
-* Changed Portal Gate Slab Crystals to be breakable.
-* Changed Portal Gate Slabs to be breakable.
-* Changed Portal Gate Stairs to be breakble.
-* Change Portal Gate Slab Crystals to have glass-breaking sounds.
+* Changed Portal Gate Stairs, Portal Gate Slabs, Portal Gate Slab Crystals to be breakable.
+* Changed Portal Gate Stairs, Portal Gate Slabs, Portal Gate Slab Crystals now have a hardness of 5.
+* Changed Portal Gate Stairs, Portal Gate Slabs, Portal Gate Slab Crystals now have pickaxes as the tool to mine.
+* Changed Portal Gate Slab Crystals to have glass-breaking sounds.
 
 ### 1.0.0 - Major Release
 * Added Portal Gate block
