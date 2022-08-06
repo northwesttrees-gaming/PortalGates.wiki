@@ -9,4 +9,4 @@ We will be using the wiki for a number of things such as tutorials, changelogs, 
 * [List of changes](https://github.com/northwesttrees-gaming/PortalGates/wiki/Changelog) 
 
 ## 🎬 Tutorials
-* [PORTAL GATES: How to use my mod, Portal Gates](https://youtu.be/xzDNQ3mlURQ)
+* [Tutorial Index](https://github.com/northwesttrees-gaming/PortalGates/wiki/Tutorials)
