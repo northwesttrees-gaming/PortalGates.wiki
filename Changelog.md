@@ -6,6 +6,7 @@
 * Changed Portal Gate Slab Crystals to have glass-breaking sounds.
 * Fixed issue where Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals could trap players.
 * Fixed issue where Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals could not be placed in Creative mode.
+* Fixed issue with Rune Stone item not properly setting default values when pulled from the creative inventory or summoned.
 * The Portal Gate block will now check if Portal Gate Steps, Portal Gate Slabs, or Portal Gate Slab Crystals exists and then remove them when broken.
 * Portal Gate blocks can now only be placed if the 8 blocks around it support breaking using the tag "portal_gates:replaceable_blocks".
 * Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals are all now grouped under the tag "portal_gates:portal_gate_blocks".
