@@ -9,22 +9,7 @@
 * The Portal Gate block will now check if Portal Gate Steps, Portal Gate Slabs, or Portal Gate Slab Crystals exists and then remove them when broken.
 * Portal Gate blocks can now only be placed if the 8 blocks around it support breaking using the tag "portal_gates:replaceable_blocks".
 * Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals are all now grouped under the tag "portal_gates:portal_gate_blocks".
-
-NOTE: The tag "portal_gates:replaceable_blocks" supports the following blocks.
-* All Air Types
-* All Water Types
-* All Lava Types
-* Snow Layers
-* Both Fire blocks
-* Saplings, Flowers, Double Flowers, Grasses, Double Grasses, and Shrubs
-* All Mushrooms and Fungus
-* Sweet Berries
-* All Vine, All Cave Vines, and All Nether vines Types
-* Lily Pads, Both Kelp, and Both Sea Grass
-* Structure Voids
-* Dead and Alive Coral
-* Roots and Nether Roots Types.
-* Spores and Nether Sprouts
+* The tag "portal_gates:replaceable_blocks" supports the following blocks: (Air, Water, Lava, Snow Layers, Fire, Saplings, Flowers, Double Flowers, Grasses, Double Grasses, Shrubs, Mushrooms, Fungus, Sweet Berries, Vine, Cave Vines, Nether Vines, Lily Pads, Kelp, Sea Grass, Structure Voids, Coral, Dead Coral, Roots, Nether Roots, Spores, Nether Sprouts)
 
 ### 1.0.0 - Major Release
 * Added Portal Gate block
