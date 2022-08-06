@@ -1,0 +1,12 @@
+# Welcome to the Portal Gates wiki!
+We will be using the wiki for a number of things such as tutorials, changelogs, and links to releases.
+
+## 📁 Releases & Changelog
+#### Minecraft 1.18.2
+* [v1.0.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.0.0)
+
+## 📝 Changelog
+* [List of changes]() 
+
+## 🎬 Tutorials
+* [PORTAL GATES: How to use my mod, Portal Gates](https://youtu.be/xzDNQ3mlURQ)
