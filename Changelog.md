@@ -1,4 +1,8 @@
 ## Minecraft Forge 1.18.2
+### 1.1.0 - Upcoming Update
+* Removed old "portal_gate:solids" block tag.
+* Added the Portal Gate, Portal Gate Steps, Portal Gate Slabs, and the Portal Gate Slab Crystal to the creative tab.
+
 ### 1.0.1 - Patch
 * Changed the default delay time for portal gates to 100 ticks (5 seconds).
 * Changed Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals to be breakable.
