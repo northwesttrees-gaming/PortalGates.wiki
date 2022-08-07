@@ -6,6 +6,7 @@
 * Added the Portal Gate, Portal Gate Steps, Portal Gate Slabs, and the Portal Gate Slab Crystal to the creative tab.
 * Added 10 Advancements
 * Added custom advancement background.
+* Added Teleportation Countdown Timer Text
 
 ### 1.0.1 - Patch
 * Changed the default delay time for portal gates to 100 ticks (5 seconds).
