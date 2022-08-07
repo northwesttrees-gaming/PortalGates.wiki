@@ -1,12 +1,18 @@
 ## Minecraft Forge 1.18.2
 ### 1.1.0 - Upcoming Update
-* Updated the modification display name.
-* Removed old "portal_gate:solids" block tag.
-* Added Mod Creative Tab
-* Added the Portal Gate, Portal Gate Steps, Portal Gate Slabs, and the Portal Gate Slab Crystal to the creative tab.
-* Added 10 Advancements
+* Added 10 advancements.
+* Added all portal blocks to the mod creative tab.
 * Added custom advancement background.
-* Added Teleportation Countdown Timer Text
+* Added mod creative tab.
+* Added teleportation countdown timer Text.
+* Capped the minimum delay time to 200 ticks or 10s
+* Default delay time is now 200 ticks 10s.
+* Delay time may be a bit more stable now.
+* Delay time runs via entity not block now.
+* Major overhaul to the delay time script.
+* Recipe items now use tags for cross-mod support.
+* Removed old portal_gate:solids block tag.
+* Updated the modification display name.
 
 ### 1.0.1 - Patch
 * Changed the default delay time for portal gates to 100 ticks (5 seconds).
