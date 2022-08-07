@@ -9,6 +9,7 @@
 * Default delay time is now 200 ticks 10s.
 * Delay time may be a bit more stable now.
 * Delay time runs via entity not block now.
+* Made the portal gate block recipe more expensive.
 * Major overhaul to the delay time script.
 * Recipe items now use tags for cross-mod support.
 * Removed old portal_gate:solids block tag.
