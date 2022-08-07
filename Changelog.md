@@ -1,7 +1,11 @@
 ## Minecraft Forge 1.18.2
 ### 1.1.0 - Upcoming Update
+* Updated the modification display name.
 * Removed old "portal_gate:solids" block tag.
+* Added Mod Creative Tab
 * Added the Portal Gate, Portal Gate Steps, Portal Gate Slabs, and the Portal Gate Slab Crystal to the creative tab.
+* Added 10 Advancements
+* Added custom advancement background.
 
 ### 1.0.1 - Patch
 * Changed the default delay time for portal gates to 100 ticks (5 seconds).
