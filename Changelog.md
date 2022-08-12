@@ -2,6 +2,7 @@
 ### 1.2.0 - Planned Release
 * Added support to dye Portal Gates
 * Added support to dye Portal Gate Crystals
+* Updated NBT Tag Names
 
 ### 1.1.0 - Major Release
 * Added 10 advancements.
