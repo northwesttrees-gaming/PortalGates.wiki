@@ -1,5 +1,12 @@
 ## Minecraft Forge 1.18.2
-### 1.1.0 - Upcoming Update
+### 1.2.0 - Planned Release
+* Added support to dye Portal Gates
+* Added support to dye Portal Gate Crystals
+
+### 1.1.1 - Patch
+* Fixes coming soon! 
+
+### 1.1.0 - Major Release
 * Added 10 advancements.
 * Added all portal blocks to the mod creative tab.
 * Added custom advancement background.
