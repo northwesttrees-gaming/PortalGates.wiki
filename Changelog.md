@@ -3,6 +3,8 @@
 * Added support to dye Portal Gates
 * Added support to dye Portal Gate Crystals
 * Updated NBT Tag Names
+* Fixed issue where unlinked portal gates would show countdown.
+* Fixed issue where portal gates with different delays would swap delays.
 
 ### 1.1.0 - Major Release
 * Added 10 advancements.
