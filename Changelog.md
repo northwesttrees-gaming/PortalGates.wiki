@@ -1,10 +1,14 @@
 ## Minecraft Forge 1.18.2
 ### 1.2.0 - Planned Release
+* Added 16 colors for portal gate crystal particles
+* Added 16 colors for portal gate teleport particles.
+* Added portal gate crystal particles
+* Added portal gate teleport particles swirl and single
 * Added support to dye Portal Gates
 * Added support to dye Portal Gate Crystals
-* Updated NBT Tag Names
-* Fixed issue where unlinked portal gates would show countdown.
 * Fixed issue where portal gates with different delays would swap delays.
+* Fixed issue where unlinked portal gates would show countdown.
+* Updated NBT Tag Names
 
 ### 1.1.0 - Major Release
 * Added 10 advancements.
