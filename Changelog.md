@@ -50,7 +50,7 @@
 * Added Portal Gate delay time
 * Added settings to enable or disable monsters using the portal
 * Added settings to enable or disable creatures using the portal
-* Added support for custom worlds
+* Added support for custom dimensions
 * Added unique textures for each block
 * Added Portal Gate Slab block
 * Added Portal Gate Slab Crystal block
