@@ -2,10 +2,12 @@
 ### 1.2.0 - Planned Release
 * Added 16 colors for portal gate crystal particles
 * Added 16 colors for portal gate teleport particles.
+* Added 16 teleportation particle colors and 32 particle elements.
 * Added portal gate crystal particles
 * Added portal gate teleport particles swirl and single
 * Added support to dye Portal Gates
 * Added support to dye Portal Gate Crystals
+* Added teleportation particles to entities that are teleporting.
 * Fixed issue where portal gates with different delays would swap delays.
 * Fixed issue where unlinked portal gates would show countdown.
 * Updated NBT Tag Names
