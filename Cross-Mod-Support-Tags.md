@@ -25,6 +25,9 @@ Supports both item and block tags.
 ## Portal Gate Slab
 - portal_gates:blocks/portal_gate_slab
 
+## Portal Gate Steps
+- portal_gates:blocks/portal_gate_steps
+
 ## Minecraft
 - portal_gates:minecraft/blocks/deepslate
 
