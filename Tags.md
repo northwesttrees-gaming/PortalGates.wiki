@@ -1,5 +1,5 @@
 > This page is for tags used in Portal Gates, if your looking for cross-mod support tags this is the page you want.  
-> [Cross-mod Support Tags]()
+> [Cross-mod Support Tags](https://github.com/northwesttrees-gaming/PortalGates/wiki/Cross-mod-Support-Tags)
 
 # Modification
 ## Portal Gate Blocks
