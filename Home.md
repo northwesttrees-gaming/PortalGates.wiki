@@ -15,5 +15,5 @@ Minecraft 1.18.2
 * [Tutorial Index](https://github.com/northwesttrees-gaming/PortalGates/wiki/Tutorials)
 
 ## 🏷 Tags
-[Tags](https://github.com/northwesttrees-gaming/PortalGates/wiki/Tags)
-[Cross Mod Support Tags](https://github.com/northwesttrees-gaming/PortalGates/wiki/Cross-Mod-Support-Tags)
+* [Tags](https://github.com/northwesttrees-gaming/PortalGates/wiki/Tags)
+* [Cross Mod Support Tags](https://github.com/northwesttrees-gaming/PortalGates/wiki/Cross-Mod-Support-Tags)
