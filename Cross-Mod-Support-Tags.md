@@ -4,6 +4,7 @@ These tags were added in version 1.3.0.
 ## Portal Gate
 Supports both item and block tags.
 - portal_gates:blocks/portal_gate
+- portal_gates:blocks/portal_gate/all
 - portal_gates:blocks/portal_gate/black
 - portal_gates:blocks/portal_gate/blue
 - portal_gates:blocks/portal_gate/brown
