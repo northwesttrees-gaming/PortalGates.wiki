@@ -1,5 +1,8 @@
 ## Minecraft Forge 1.18.2
 ### 1.3.0 - Planned Release
+* Added cross-mod support tags for Portal Gate blocks.
+* Changed tags for recipes
+* Removed the unused diamond block recipe tag.
 
 ### 1.2.0 - Major Release
 * Added 16 colors for portal gate crystal particles
