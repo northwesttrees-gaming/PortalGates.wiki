@@ -24,6 +24,9 @@ Supports both item and block tags.
 ## Portal Gate Slab
 - portal_gates:blocks/portal_gate_slab
 
+# Items
+- portal_gates:items/rune_stone
+
 # Forge
 ## Items
 - forge:bucket/water
