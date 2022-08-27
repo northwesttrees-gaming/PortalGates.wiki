@@ -1,5 +1,6 @@
 These tags were added in version 1.3.0.
 # Blocks
+
 ## Portal Gate
 Supports both item and block tags.
 - portal_gates:blocks/portal_gate
@@ -19,3 +20,6 @@ Supports both item and block tags.
 - portal_gates:blocks/portal_gate/red
 - portal_gates:blocks/portal_gate/white
 - portal_gates:blocks/portal_gate/yellow
+
+## Portal Gate Slab
+- portal_gates:blocks/portal_gate_slab
