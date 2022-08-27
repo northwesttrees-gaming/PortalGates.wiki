@@ -1,6 +1,21 @@
 > This page is for tags used in Portal Gates, if your looking for cross-mod support tags this is the page you want.  
 > [Cross-mod Support Tags](https://github.com/northwesttrees-gaming/PortalGates/wiki/Cross-Mod-Support-Tags)
 
+# Recipes
+## Item Tags
+These tags are used for crafting recipes for the blocks.
+
+**1.3.0 and above:**
+- portal_gates:recipe/lodestone_block  
+
+**1.2.0 and below:**
+- portal_gates:recipe/loadstone
+- portal_gates:recipe/diamond_block
+
+**1.0.0 and above:**
+- portal_gates:recipe/amethyst_shard_item
+- portal_gates:recipe/deepslate_block 
+
 # Modification
 ## Portal Gate Blocks
 - portal_gates:portal_gate_blocks
