@@ -1,6 +1,7 @@
 ## Minecraft Forge 1.18.2
 ### 1.3.0 - Planned Release
 * Added cross-mod support tags for Portal Gate blocks.
+* Added cross-mod support tags for Portal Gate Slab blocks.
 * Changed tags for recipes
 * Removed the unused diamond block recipe tag.
 
