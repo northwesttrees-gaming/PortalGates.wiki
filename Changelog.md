@@ -5,7 +5,9 @@
 * Added cross-mod support tags for Portal Gate Slab blocks.
 * Added cross-mod support tags for Portal Gate Steps blocks.
 * Added cross-mod support tags for Rune Stone items.
+* Added cross-mod support for some forge tags.
 * Added cross-mod support throughout all the procedures.
+* Added some custom forge tags.
 * Changed tags for recipes
 * Removed the unused diamond block recipe tag.
 
