@@ -6,15 +6,15 @@
 These tags are used for crafting recipes for the blocks.
 
 **1.3.0 and above:**
-- portal_gates:recipe/lodestone_block  
+- portal_gates:recipe/lodestone
+- portal_gates:recipe/amethyst_shard
+- portal_gates:recipe/deepslate
 
 **1.2.0 and below:**
+- portal_gates:recipe/amethyst_shard_item
+- portal_gates:recipe/deepslate_block
 - portal_gates:recipe/loadstone
 - portal_gates:recipe/diamond_block
-
-**1.0.0 and above:**
-- portal_gates:recipe/amethyst_shard_item
-- portal_gates:recipe/deepslate_block 
 
 # Modification
 ## Portal Gate Blocks
