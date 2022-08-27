@@ -28,6 +28,26 @@ Supports both item and block tags.
 ## Portal Gate Steps
 - portal_gates:blocks/portal_gate_steps
 
+## Portal Gate Crystals
+- portal_gates:blocks/portal_gate_crystal
+- portal_gates:blocks/portal_gate_crystal/all
+- portal_gates:blocks/portal_gate_crystal/black
+- portal_gates:blocks/portal_gate_crystal/blue
+- portal_gates:blocks/portal_gate_crystal/brown
+- portal_gates:blocks/portal_gate_crystal/cyan
+- portal_gates:blocks/portal_gate_crystal/gray
+- portal_gates:blocks/portal_gate_crystal/green
+- portal_gates:blocks/portal_gate_crystal/light_blue
+- portal_gates:blocks/portal_gate_crystal/light_gray
+- portal_gates:blocks/portal_gate_crystal/lime
+- portal_gates:blocks/portal_gate_crystal/magenta
+- portal_gates:blocks/portal_gate_crystal/orange
+- portal_gates:blocks/portal_gate_crystal/pink
+- portal_gates:blocks/portal_gate_crystal/purple
+- portal_gates:blocks/portal_gate_crystal/red
+- portal_gates:blocks/portal_gate_crystal/white
+- portal_gates:blocks/portal_gate_crystal/yellow
+
 ## Minecraft
 - portal_gates:minecraft/blocks/deepslate
 
