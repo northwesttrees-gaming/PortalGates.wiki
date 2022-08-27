@@ -1,0 +1,61 @@
+> This page is for tags used in Portal Gates, if your looking for cross-mod support tags this is the page you want.  
+> [Cross-mod Support Tags]()
+
+# Modification
+## Portal Gate Blocks
+- portal_gates:portal_gate_blocks
+
+| Use |
+| --- |
+| Only a block tag is used for this tag. |
+| Used for removing portal blocks when the portal gate is broken. |
+
+Contents:
+- All Portal Gate Crystal blocks
+- Portal Gate Steps
+- Portal Gate Slab
+
+## Block Portal Gate
+- portal_gates:block/portal_gate
+
+| Use |
+| --- |
+| Only a block tag is used for this tag. |
+| Used for targeting all portal gate blocks in some script. |
+
+Contents:
+- All Portal Gate blocks.
+
+## Replaceable Blocks
+- portal_gates:replaceable_blocks
+
+| Use |
+| --- |
+| Only a block tag is used for this tag. |
+| Used when placing a portal gate block to determine if there is space. |
+
+Contents:
+- All air blocks
+- All water blocks
+- All lava blocks
+- All sapling blocks
+- All dead bush blocks
+- All grass-like blocks (ferns/grass)
+- All single flower blocks
+- All double flower blocks
+- All double grass-line blocks (ferns/grass)
+- All fungus and mushrooms blocks
+- All fire blocks (nether/surface)
+- All vine blocks (nether/surface)
+- All kelp blocks
+- All seagrass blocks
+- All dead coral blocks
+- All coral blocks
+- All root blocks (nether/surface)
+- All sprout blocks
+- Lilypad blocks
+- Spore blocks.
+- Snow layers
+- Structure void blocks
+- Sugarcane blocks
+- Sweet berry bush blocks
