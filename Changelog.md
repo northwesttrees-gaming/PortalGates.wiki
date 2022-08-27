@@ -2,6 +2,8 @@
 ### 1.3.0 - Planned Release
 * Added cross-mod support tags for Portal Gate blocks.
 * Added cross-mod support tags for Portal Gate Slab blocks.
+* Added cross-mod support tags for Portal Gate Steps blocks.
+* Added cross-mod support throughout all the procedures.
 * Changed tags for recipes
 * Removed the unused diamond block recipe tag.
 
