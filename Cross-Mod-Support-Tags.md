@@ -1,3 +1,4 @@
+These tags were added in version 1.3.0.
 # Blocks
 ## Portal Gate
 Supports both item and block tags.
