@@ -8,9 +8,12 @@
 * Added cross-mod support for some forge tags.
 * Added cross-mod support throughout all the procedures.
 * Added some custom forge tags.
+* Changed tag portal_gates:portal_gate_blocks to portal_gates:mechanics/portal_gate/removeable_blocks
+* Changed tag portal_gates:replaceable_blocks to portal_gates:mechanics/replaceable_blocks
 * Changed tags for recipes
 * Fixed a condition testing for any block rather than the portal gate default block.
 * Removed the unused diamond block recipe tag.
+* Removed unused tags.
 
 ### 1.2.0 - Major Release
 * Added 16 colors for portal gate crystal particles
