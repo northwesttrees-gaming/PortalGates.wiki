@@ -14,7 +14,7 @@ These tags are used for crafting recipes for the blocks.
 - portal_gates:recipe/amethyst_shard_item
 - portal_gates:recipe/deepslate_block
 - portal_gates:recipe/loadstone
-- portal_gates:recipe/diamond_block
+- portal_gates:recipe/diamond_block - (only used in 1.1.0)
 
 # Modification
 ## Portal Gate Blocks
