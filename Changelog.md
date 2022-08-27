@@ -1,5 +1,7 @@
 ## Minecraft Forge 1.18.2
-### 1.2.0 - Planned Release
+### 1.3.0 - Planned Release
+
+### 1.2.0 - Major Release
 * Added 16 colors for portal gate crystal particles
 * Added 16 colors for portal gate teleport particles.
 * Added 16 teleportation particle colors and 32 particle elements.
