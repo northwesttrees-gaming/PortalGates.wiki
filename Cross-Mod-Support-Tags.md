@@ -25,8 +25,12 @@ Supports both item and block tags.
 ## Portal Gate Slab
 - portal_gates:blocks/portal_gate_slab
 
+## Minecraft
+- portal_gates:minecraft/blocks/deepslate
+
 # Items
 - portal_gates:items/rune_stone
+- portal_gates:minecraft/items/amethyst_shard
 
 # Forge
 ## Items
