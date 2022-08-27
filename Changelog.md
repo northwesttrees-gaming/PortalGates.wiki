@@ -9,6 +9,7 @@
 * Added cross-mod support throughout all the procedures.
 * Added some custom forge tags.
 * Changed tags for recipes
+* Fixed a condition testing for any block rather than the portal gate default block.
 * Removed the unused diamond block recipe tag.
 
 ### 1.2.0 - Major Release
