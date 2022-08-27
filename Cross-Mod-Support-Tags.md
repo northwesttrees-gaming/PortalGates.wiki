@@ -23,3 +23,23 @@ Supports both item and block tags.
 
 ## Portal Gate Slab
 - portal_gates:blocks/portal_gate_slab
+
+# Forge
+## Items
+- forge:bucket/water
+- forge:dyes/black
+- forge:dyes/blue
+- forge:dyes/brown
+- forge:dyes/cyan
+- forge:dyes/gray
+- forge:dyes/green
+- forge:dyes/light_blue
+- forge:dyes/light_gray
+- forge:dyes/lime
+- forge:dyes/magenta
+- forge:dyes/orange
+- forge:dyes/pink
+- forge:dyes/purple
+- forge:dyes/red
+- forge:dyes/white
+- forge:dyes/yellow
