@@ -20,3 +20,4 @@ Minecraft 1.18.2
 * [Cross Mod Support Tags](https://github.com/northwesttrees-gaming/PortalGates/wiki/Cross-Mod-Support-Tags)
 
 ## 🥣 Recipes
+* [Crafting Recipes](https://github.com/northwesttrees-gaming/PortalGates/wiki/Recipes)
