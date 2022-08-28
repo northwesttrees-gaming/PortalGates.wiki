@@ -1,5 +1,6 @@
 ## Minecraft Forge 1.18.2
 ### 1.4.0 - Upcoming Release
+* Coming Soon!
 
 ### 1.3.0 - Minor Release
 * Added cross-mod support tags for Portal Gate blocks.
