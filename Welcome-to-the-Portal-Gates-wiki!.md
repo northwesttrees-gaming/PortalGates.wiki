@@ -1,4 +1,3 @@
-# Welcome to the Portal Gates wiki!
 We will be using the wiki for a number of things such as tutorials, changelogs, and links to releases.
 
 ## 🥣 Recipes
