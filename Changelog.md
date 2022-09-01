@@ -1,8 +1,10 @@
 ## Minecraft Forge 1.18.2
 ### 1.4.0 - Upcoming Release
 * Added panic button item
-* Added panic button script.
-* Fixed issue with player entities showing teleport particles on unlinked portal gates.
+* Added panic button script
+* Added Forge gates remote energy and fluid transport block
+* Added Game Rule to control forge gate resource cost for its use
+* Fixed issue with player entities showing teleport particles on unlinked portal gates
 
 ### 1.3.0 - Minor Release
 * Added cross-mod support tags for Portal Gate blocks.
