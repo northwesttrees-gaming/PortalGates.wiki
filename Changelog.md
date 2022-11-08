@@ -1,5 +1,6 @@
 ## Minecraft Forge 1.19.2
 ### 1.5.0 - Minor Release
+I did not notice I had added some features in 1.4.0 that were incomplete in development, this update patches those problems.
 * Added Panic Button recipe
 * Added Forge Gate recipe
 * Changed math for forge gate resource cost
