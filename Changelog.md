@@ -1,15 +1,13 @@
 ## Minecraft Forge 1.19.2
-### 1.5.0 - Upcoming
+### 1.5.0 - Minor Release
 * Added Panic Button recipe
 * Added Forge Gate recipe
 * Changed math for forge gate resource cost
 * Fixed Panic Button not working
 
-### 1.4.0
+### 1.4.0 - Minor Release
+Added features below, some things were missing and have been fixed in 1.5.0.
 * Ported Portal Gates to Minecraft 1.19.2
-
-Added features below may not be working in 1.19.2, Looking at solutions for a fix.
-
 * Added panic button item
 * Added panic button script
 * Added Forge gates remote energy and fluid transport block
@@ -34,9 +32,9 @@ Added features below may not be working in 1.19.2, Looking at solutions for a fi
 * Removed unused tags.
 
 ### 1.2.0 - Major Release
-* Added 16 colors for portal gate crystal particles
-* Added 16 colors for portal gate teleport particles.
-* Added 16 teleportation particle colors and 32 particle elements.
+* Added 16 colours for portal gate crystal particles
+* Added 16 colours for portal gate teleport particles.
+* Added 16 teleportation particle colours and 32 particle elements.
 * Added portal gate crystal particles
 * Added portal gate teleport particles swirl and single
 * Added support to dye Portal Gates
