@@ -1,5 +1,11 @@
-## Minecraft Forge 1.18.2
-### 1.4.0 - Upcoming Release
+## Minecraft Forge 1.19.2
+### 1.5.0 - Upcoming
+* Added Panic Button recipe [Recipe]()
+* Added Forge Gate Recipe [Recipe]()
+* Changed math for forge gate resource cost.
+* Fixed Panic Button not working
+
+### 1.4.0
 * Ported Portal Gates to Minecraft 1.19.2
 
 Added features below may not be working in 1.19.2, Looking at solutions for a fix.
@@ -10,6 +16,7 @@ Added features below may not be working in 1.19.2, Looking at solutions for a fi
 * Added Game Rule to control forge gate resource cost for its use
 * Fixed issue with player entities showing teleport particles on unlinked portal gates
 
+## Minecraft Forge 1.18.2
 ### 1.3.0 - Minor Release
 * Added cross-mod support tags for Portal Gate blocks.
 * Added cross-mod support tags for Portal Gate Crystal blocks.
