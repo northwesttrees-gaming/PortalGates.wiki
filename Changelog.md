@@ -1,8 +1,8 @@
 ## Minecraft Forge 1.19.2
 ### 1.5.0 - Upcoming
-* Added Panic Button [Recipe]()
-* Added Forge Gate [Recipe]()
-* Changed math for forge gate resource cost.
+* Added Panic Button recipe
+* Added Forge Gate recipe
+* Changed math for forge gate resource cost
 * Fixed Panic Button not working
 
 ### 1.4.0
