@@ -1,5 +1,9 @@
 ## Minecraft Forge 1.18.2
 ### 1.4.0 - Upcoming Release
+* Ported Portal Gates to Minecraft 1.19.2
+
+Added features below may not be working in 1.19.2, Looking at solutions for a fix.
+
 * Added panic button item
 * Added panic button script
 * Added Forge gates remote energy and fluid transport block
