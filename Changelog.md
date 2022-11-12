@@ -1,4 +1,7 @@
 ## Minecraft Forge 1.19.2
+### 1.6.0 - Minor Release - Planned Update
+More information will be released soon!
+
 ### 1.5.0 - Minor Release
 I did not notice I had added some features in 1.4.0 that were incomplete in development, this update patches those problems.
 * Added Panic Button recipe
@@ -65,8 +68,8 @@ Added features below, some things were missing and have been fixed in 1.5.0.
 ### 1.0.1 - Patch
 * Changed the default delay time for portal gates to 100 ticks (5 seconds).
 * Changed Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals to be breakable.
-* Changed Portal Gate Steps, Portal Gate Slabs, Portal Gate Slab Crystals now have a hardness of 5.
-* Changed Portal Gate Steps, Portal Gate Slabs, Portal Gate Slab Crystals now have pickaxes as the tool to mine.
+* Changed Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals now have a hardness of 5.
+* Changed Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals now have pickaxes as the tool to mine.
 * Changed Portal Gate Slab Crystals to have glass-breaking sounds.
 * Fixed issue where Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals could trap players.
 * Fixed issue where Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals could not be placed in Creative mode.
