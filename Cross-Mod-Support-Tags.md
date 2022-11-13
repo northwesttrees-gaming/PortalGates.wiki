@@ -1,8 +1,17 @@
 These tags were added in version 1.3.0.
 # Blocks
+> Supports both item and block tags.
 
-## Portal Gate
-Supports both item and block tags.
+### Item Teleporter
+- portal_gates:blocks/item_teleporter
+
+### Forge Gate
+- portal_gates:blocks/forge_gate
+
+### Obsidian Anchor
+- portal_gates:blocks/obsidian_anchor
+
+### Portal Gate
 - portal_gates:blocks/portal_gate
 - portal_gates:blocks/portal_gate/all
 - portal_gates:blocks/portal_gate/black
@@ -22,13 +31,13 @@ Supports both item and block tags.
 - portal_gates:blocks/portal_gate/white
 - portal_gates:blocks/portal_gate/yellow
 
-## Portal Gate Slab
+### Portal Gate Slab
 - portal_gates:blocks/portal_gate_slab
 
-## Portal Gate Steps
+### Portal Gate Steps
 - portal_gates:blocks/portal_gate_steps
 
-## Portal Gate Crystals
+### Portal Gate Crystals
 - portal_gates:blocks/portal_gate_crystal
 - portal_gates:blocks/portal_gate_crystal/all
 - portal_gates:blocks/portal_gate_crystal/black
@@ -48,15 +57,20 @@ Supports both item and block tags.
 - portal_gates:blocks/portal_gate_crystal/white
 - portal_gates:blocks/portal_gate_crystal/yellow
 
-## Minecraft
+### Minecraft
 - portal_gates:minecraft/blocks/deepslate
 
 # Items
+### Mod
+- portal_gates:items/anchor_essence
+- portal_gates:items/panic_button
 - portal_gates:items/rune_stone
+
+### Minecraft
 - portal_gates:minecraft/items/amethyst_shard
 
 # Forge
-## Items
+### Items
 - forge:bucket/water
 - forge:dyes/black
 - forge:dyes/blue
