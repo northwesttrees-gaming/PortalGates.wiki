@@ -10,6 +10,11 @@ We will be using the wiki for a number of things such as tutorials, changelogs, 
 * [List of changes](https://github.com/northwesttrees-gaming/PortalGates/wiki/Changelog) 
 
 ## 📁 Releases & Downloads
+Minecraft 1.19.2
+* [v1.6.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.6.0)
+* [v1.5.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.5.0)
+* [v1.4.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.4.0)
+
 Minecraft 1.18.2
 * [v1.3.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.3.0)
 * [v1.2.0](https://github.com/northwesttrees-gaming/PortalGates/releases/tag/1.2.0)
