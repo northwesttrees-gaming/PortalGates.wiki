@@ -1,5 +1,7 @@
 ## Minecraft Forge 1.19.2
-### 1.6.0 - Minor Release - Planned Update
+### 1.6.0 - Minor Release
+> Planned Update  
+  
 Huge thanks to ___**Kleiders**___ for the script for getting the namespace and item name from item stack variables.  
 Item Teleporters would have been limited to the same world otherwise.  
   
