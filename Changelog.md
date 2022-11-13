@@ -12,6 +12,7 @@ Changes:
 * Added Item Teleporter
 * Added Obsidian Anchor
 * Added item tags for new items used in the latest recipes.
+* Added tags for cross-mod support for the past two updates.
 * Added recipes for Item Teleporter, Obsidian Anchor, and Anchor Essence.
 * Added support for Item Teleports to the Rune Stone.
 
