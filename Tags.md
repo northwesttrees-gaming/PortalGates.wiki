@@ -6,15 +6,28 @@
 These tags are used for crafting recipes for the blocks.
 
 **1.3.0 and above:**
-- portal_gates:recipe/lodestone
 - portal_gates:recipe/amethyst_shard
+- portal_gates:recipe/anchor_essence
+- portal_gates:recipe/compass
+- portal_gates:recipe/crying_obsidian
 - portal_gates:recipe/deepslate
+- portal_gates:recipe/dragon_breath
+- portal_gates:recipe/glass
+- portal_gates:recipe/gold_ingot
+- portal_gates:recipe/heart_of_the_sea
+- portal_gates:recipe/lodestone
+- portal_gates:recipe/nautilus_shell
+- portal_gates:recipe/nether_star
+- portal_gates:recipe/obsidian
+- portal_gates:recipe/phantom_membrane
+- portal_gates:recipe/redstone_torch
+- portal_gates:recipe/runestone
 
 **1.2.0 and below:**
 - portal_gates:recipe/amethyst_shard_item
 - portal_gates:recipe/deepslate_block
-- portal_gates:recipe/loadstone
 - portal_gates:recipe/diamond_block - (unused)
+- portal_gates:recipe/loadstone
 
 # Modification
 ## Portal Gate Blocks
