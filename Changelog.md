@@ -1,16 +1,31 @@
 ## Minecraft Forge 1.19.2
 ### 1.6.0 - Minor Release - Planned Update
-More information will be released soon!
+Huge thanks to ___**Kleiders**___ for the script for getting the namespace and item name from item stack variables.  
+Item Teleporters would have been limited to the same world otherwise.  
+  
+Changes:  
+> Has a chance to change before release.
+* Added Anchor Essence
+* Added Advancements for Panic Button, Forge Gate, Item Teleporter, Obsidian Anchor, and Anchor Essence.
+* Added Item Teleporter
+* Added Obsidian Anchor
+* Added item tags for new items used in the latest recipes.
+* Added recipes for Item Teleporter, Obsidian Anchor, and Anchor Essence.
+* Added support for Item Teleports to the Rune Stone.
 
 ### 1.5.0 - Minor Release
-I did not notice I had added some features in 1.4.0 that were incomplete in development, this update patches those problems.
+I did not notice I had added some features in 1.4.0 that were incomplete in development, this update patches those problems.  
+  
+Changes: 
 * Added Panic Button recipe
 * Added Forge Gate recipe
 * Changed math for forge gate resource cost
 * Fixed Panic Button not working
 
 ### 1.4.0 - Minor Release
-Added features below, some things were missing and have been fixed in 1.5.0.
+Added features below, some things were missing and have been fixed in 1.5.0.  
+  
+Changes: 
 * Ported Portal Gates to Minecraft 1.19.2
 * Added panic button item
 * Added panic button script
@@ -20,6 +35,7 @@ Added features below, some things were missing and have been fixed in 1.5.0.
 
 ## Minecraft Forge 1.18.2
 ### 1.3.0 - Minor Release
+Changes: 
 * Added cross-mod support tags for Portal Gate blocks.
 * Added cross-mod support tags for Portal Gate Crystal blocks.
 * Added cross-mod support tags for Portal Gate Slab blocks.
@@ -36,6 +52,7 @@ Added features below, some things were missing and have been fixed in 1.5.0.
 * Removed unused tags.
 
 ### 1.2.0 - Major Release
+Changes: 
 * Added 16 colours for portal gate crystal particles
 * Added 16 colours for portal gate teleport particles.
 * Added 16 teleportation particle colours and 32 particle elements.
@@ -49,6 +66,7 @@ Added features below, some things were missing and have been fixed in 1.5.0.
 * Updated NBT Tag Names
 
 ### 1.1.0 - Major Release
+Changes: 
 * Added 10 advancements.
 * Added all portal blocks to the mod creative tab.
 * Added custom advancement background.
@@ -66,6 +84,7 @@ Added features below, some things were missing and have been fixed in 1.5.0.
 * Updated the modification display name.
 
 ### 1.0.1 - Patch
+Changes: 
 * Changed the default delay time for portal gates to 100 ticks (5 seconds).
 * Changed Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals to be breakable.
 * Changed Portal Gate Steps, Portal Gate Slabs, and Portal Gate Slab Crystals now have a hardness of 5.
@@ -80,6 +99,7 @@ Added features below, some things were missing and have been fixed in 1.5.0.
 * The tag "portal_gates:replaceable_blocks" supports the following blocks: (Air, Water, Lava, Snow Layers, Fire, Saplings, Flowers, Double Flowers, Grasses, Double Grasses, Shrubs, Mushrooms, Fungus, Sweet Berries, Vine, Cave Vines, Nether Vines, Lily Pads, Kelp, Sea Grass, Structure Voids, Coral, Dead Coral, Roots, Nether Roots, Spores, Nether Sprouts)
 
 ### 1.0.0 - Major Release
+Changes: 
 * Added Portal Gate block
 * Added Rune Stone
 * Added Rune Stone modes
