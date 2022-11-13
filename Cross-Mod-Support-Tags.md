@@ -1,4 +1,7 @@
-These tags were added in version 1.3.0.
+> This page may update based on different versions.  
+> The tags may not work on some versions based on the mod version they were added in.  
+> 
+> " Last Updated in version 1.6.0 "
 # Blocks
 > Supports both item and block tags.
 
