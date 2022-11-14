@@ -1,7 +1,7 @@
 ## Minecraft Forge 1.19.2
 ### 1.6.1 - Patch
 Changes:
-* Fixed a chunk loading-related issue
+* Fixed a chunk-loading-related issue
 
 ### 1.6.0 - Minor Release
 
