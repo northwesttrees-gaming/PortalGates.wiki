@@ -1,4 +1,8 @@
 ## Minecraft Forge 1.19.2
+### 1.6.1 - Patch
+Changes:
+* Fixed a chunk loading-related issue
+
 ### 1.6.0 - Minor Release
 
 Huge thanks to ___**Kleiders**___ for the script for getting the namespace and item name from item stack variables.  
