@@ -1,4 +1,7 @@
 ## Minecraft Forge 1.19.2
+### 1.6.2 - Patch
+* Fixed an issue where Obsidian Anchors dropped when any block was broken.
+
 ### 1.6.1 - Patch
 Changes:
 * Fixed a chunk-loading-related issue
